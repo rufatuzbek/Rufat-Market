@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rufat Market</title>
+  <style>
+    :root { --bg: #f4f5f7; --card: #fff; --purple: #7000ff; --text: #111827; --muted: #6b7280; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); padding-bottom: 84px; }
+    header { position: sticky; top: 0; z-index: 10; background: var(--card); padding: 12px; border-bottom: 1px solid #e5e7eb; }
+    .brand { font-weight: 800; color: var(--purple); font-size: 18px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; }
+    .badge { font-size: 11px; background: #ede9fe; color: var(--purple); padding: 3px 8px; border-radius: 999px; }
+    input.search { width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid #d1d5db; background: #f9fafb; }
+    .cats { display: flex; gap: 8px; overflow-x: auto; padding: 10px 12px; }
+    .cat { border: 0; background: #e5e7eb; color: var(--text); padding: 7px 12px; border-radius: 999px; white-space: nowrap; font-size: 13px; cursor: pointer; }
+    .cat.active { background: var(--purple); color: #fff; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; padding: 0 12px; }
+    .prod { background: var(--card); border-radius: 12px; padding: 10px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 1px 2px rgba(0,0,0,.05); }
+    .thumb { height: 78px; border-radius: 10px; background: #ede9fe; display: flex; align-items: center; justify-content: center; font-size: 30px; margin-bottom: 8px; }
+    .price { font-weight: 700; font-size: 14px; }
+    .installment { font-size: 11px; background: #fef08a; color: #111827; display: inline-block; padding: 2px 6px; border-radius: 6px; margin: 4px 0 8px; }
+    .btn { width: 100%; border: 0; background: var(--purple); color: #fff; padding: 8px; border-radius: 9px; font-weight: 600; cursor: pointer; font-size: 13px; }
+    .more-wrap { padding: 12px; text-align: center; }
+    .sheet { position: fixed; left: 0; right: 0; bottom: 0; background: var(--card); border-top: 1px solid #e5e7eb; padding: 12px; display: flex; justify-content: space-between; align-items: center; }
+    .panel { display: none; padding: 12px; }
+    .panel.active { display: block; }
+    .card { background: var(--card); border-radius: 12px; padding: 12px; margin-bottom: 10px; }
+    .row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .qty-btn { border: 1px solid #d1d5db; background: #fff; border-radius: 7px; padding: 4px 10px; font-weight: 700; cursor: pointer; }
+    .tabs { display: flex; gap: 6px; padding: 0 12px 10px; }
+    .tab { flex: 1; padding: 9px; border-radius: 10px; border: 1px solid #d1d5db; background: #fff; font-weight: 600; cursor: pointer; font-size: 13px; }
+    .tab.active { border-color: var(--purple); color: var(--purple); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span>Rufat Market</span>
+      <span class="badge" id="foundCount">5200 ta</span>
+    </div>
+    <input class="search" id="search
+      
